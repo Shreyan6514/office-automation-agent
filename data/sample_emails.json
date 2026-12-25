@@ -1,0 +1,30 @@
+[
+    {
+      "id": "email_001",
+      "sender": "anna.kowalska@novatech.eu",
+      "subject": "Urgent: Q1 Budget Review Meeting",
+      "date": "2026-12-25T09:15:00",
+      "body": "Hi Shreyan, we need to review the Q1 engineering budget before year-end. Can we schedule a 45-minute meeting on 2026-12-28 at 14:00? Please also bring a summary of the cloud hosting costs ($4,200/month) and the two open intern roles."
+    },
+    {
+      "id": "email_002",
+      "sender": "it-helpdesk@novatech.eu",
+      "subject": "Scheduled VPN Maintenance Tonight",
+      "date": "2026-12-25T11:30:00",
+      "body": "Please be advised that the corporate VPN will undergo maintenance on 2026-12-26 from 01:00 to 03:00 CET. No action is required from users, though active sessions will disconnect briefly."
+    },
+    {
+      "id": "email_003",
+      "sender": "invoice-noreply@cloudvendor.com",
+      "subject": "Invoice #INV-2026-8841 Due Jan 10",
+      "date": "2026-12-25T13:05:00",
+      "body": "Thank you for using CloudVendor. Invoice #INV-2026-8841 for 1,850.00 EUR is due on 2027-01-10. Please confirm receipt and generate a payment summary memo for finance."
+    },
+    {
+      "id": "email_004",
+      "sender": "deals@random-promo.example",
+      "subject": "50% Off Office Chairs Today Only!",
+      "date": "2026-12-25T14:20:00",
+      "body": "Upgrade your home office today! Huge discounts on ergonomic chairs and standing desks. Click here to unsubscribe."
+    }
+  ]

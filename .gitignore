@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+data/office_agent.db
+logs/
+outputs/
+.pytest_cache/
